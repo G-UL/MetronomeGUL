@@ -1,6 +1,3 @@
-// React
-import {useState} from "react";
-
 // Projects
 import Header from "./components/Header/Header";
 import Footer from "./components/Footer/Footer";
